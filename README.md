@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="output.gif?v=10e2d086">
-  <source media="(prefers-color-scheme: light)" srcset="output.gif?v=10e2d086">
-  <img alt="Animated GitHub profile terminal" src="output.gif?v=10e2d086" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="output.gif?v=410eb724">
+  <source media="(prefers-color-scheme: light)" srcset="output.gif?v=410eb724">
+  <img alt="Animated GitHub profile terminal" src="output.gif?v=410eb724" width="100%">
 </picture>
 
 </div>
